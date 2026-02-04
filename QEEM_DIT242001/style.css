@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f2f2;
+}
+
+/* header */
+header {
+  background: #blue;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.tagline {
+  font-style: italic;
+}
+
+/* navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  background: black;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: white;
+}
+
+/* home */
+main {
+  padding: 20px;
+}
+
+/* SECTIONS */
+section, article {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border-left: 6px solid black;
+}
+
+/* IMAGES */
+.photo {
+  width: 50%;
+  max-width: 250px;
+  border: 3px solid black;
+}
+
+/* FOOTER */
+footer {
+  background: white;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    text-align: center;
+    border-top: 1px solid black;
+  }
+}
